@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://trendora-online26.github.io/trendora-site/sitemap.xml
